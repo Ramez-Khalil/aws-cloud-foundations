@@ -1,7 +1,7 @@
 # Architecture Notes
 
 ## Goal
-Document a simple AWS setup and explain how core services work together in a business context.
+A reporting job needs compute, a place to save its output and permissions to write the files. These notes map each requirement to an AWS service.
 
 ## Services and Roles
 ### EC2 (Compute)
@@ -25,7 +25,3 @@ Document a simple AWS setup and explain how core services work together in a bus
 - Use strong passwords and MFA
 - Limit public access to S3 buckets unless required
 - Restrict inbound access to EC2 via security groups
-
-## Next Steps
-- Document a sample S3 bucket configuration (settings + access controls)
-- Add a simple “cloud checklist” for setup and best practices

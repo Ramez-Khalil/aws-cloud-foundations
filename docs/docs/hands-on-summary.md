@@ -1,18 +1,11 @@
-# AWS Coursework Exposure — Evidence Status
+# Cloud architecture coursework
 
-**Training record:** AWS Academy Cloud Foundations is recorded as training in Career OS, with supporting completion proof pending. It is **not** an AWS certification.
+I used the reporting example to separate three questions that are easy to conflate.
 
-Earlier self-reported notes described use of S3, EC2, IAM, and the AWS console during guided coursework. No original cloud configuration, resource inventory, screenshots, logs, or completion records are included in this repository, so those **hands-on actions cannot be independently verified here**.
+1. **Where does the work run?** EC2 supplies compute. Keeping the output in S3 separates a report’s storage from the instance that produced it.
+2. **Who can use the output?** The reporting job and readers perform different tasks. Their permissions can reflect the specific files and actions each needs.
+3. **Who can reach the server?** A network connection to an instance and permission to read an object are separate checks.
 
-## Learning topics
+These notes describe the design studied in AWS Academy Cloud Foundations. The repository contains no deployment records or runtime tests.
 
-- Object storage, bucket access, and the concept of blocking unintended public access (S3).
-- Virtual machines, compute sizing, and instance lifecycle (EC2).
-- Users, roles, permissions, and least privilege (IAM).
-- Cloud networking boundaries and security groups (VPC).
-
-This file is a **learning/exposure note**, not proof that any specific AWS resource was provisioned or that production cloud systems were managed.
-
-## What would complete the evidence
-
-A dated AWS Academy training document and approved, sanitized screenshots or configurations from any actual exercises. Until these exist, the main repository README deliberately avoids deployment and certification claims.
+[Return to the architecture notes](../architecture-notes.md)
